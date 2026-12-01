@@ -19,7 +19,7 @@
 | Name | Affiliation |
 |---|---|
 | **Rajarshi Ray** | Tampere University, Finland |
-| **Yunseon Lee** | University of Helsinki, Finland|
+| **Yunseon (Sunnie) Lee** | University of Helsinki, Finland |
 
 ## 📌 Overview
 
